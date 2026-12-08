@@ -1,7 +1,6 @@
 # TRACER
 
 **Learning Taxonomic Reasoning for Candidate-Free Species Recognition**  
-Hongliang Chen · HKUST (Guangzhou) · Course project, 2026
 
 TRACER combines structured chain-of-thought supervised fine-tuning (SFT) with Branch-Aware Policy Learning (BPL). Given one image, it generates a species name and seven-rank taxonomic path without candidate names or inference-time retrieval. TRACER stands for **Taxonomic Reasoning with Ancestry Checking and Evidence-guided Recognition**.
 
