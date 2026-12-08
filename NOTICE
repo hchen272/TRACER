@@ -1,0 +1,18 @@
+TRACER course reproduction code and reviewed training annotations
+Hongliang Chen, 2026
+
+A repository-wide open-source license has not been selected. Model and dataset
+licenses remain separate from this source distribution.
+
+Built with Qwen. Qwen2.5-VL-3B-Instruct is downloaded by the user under its own
+Qwen RESEARCH LICENSE AGREEMENT. No Qwen weights or trained adapters are bundled.
+
+CUB-200-2011: Wah, Branson, Welinder, Perona and Belongie, 2011,
+The Caltech-UCSD Birds-200-2011 Dataset, CNS-TR-2011-001.
+Dataset photographs are not distributed here. Consult the official dataset terms.
+
+Fine-R1 motivates positive/negative-image training and the seen/unseen class split.
+The training-image selection and frozen BPL bag manifest are local to TRACER.
+
+The portable core is adapted from this project's experiment implementation;
+source file hashes and rename mappings are retained in assets/core_provenance.json.

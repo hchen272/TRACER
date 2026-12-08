@@ -1,0 +1,79 @@
+[
+  {
+    "module": "actions.py",
+    "original": "singlepass_actions.py",
+    "source_sha256": "7929ced654f4b55b1fa5060c3e666e649ad1c8924d211581e2751aeb849c956d"
+  },
+  {
+    "module": "action_utils.py",
+    "original": "singlepass_actionpair_core.py",
+    "source_sha256": "eebd7cb1412375629fb78faa9bfab18d84e50a968d4715df2b9288493d9c1462"
+  },
+  {
+    "module": "answer_parser.py",
+    "original": "content_answer_v2.py",
+    "source_sha256": "3e1c135672d51a64081bbf00b657e5962e47831b0286b84ac88e3c1d66795edd"
+  },
+  {
+    "module": "metrics_parser.py",
+    "original": "shortprompt_metrics.py",
+    "source_sha256": "16098062937d447cc6d14932a15874bf9991ff3b1733ba0b43f9acf77034d5db"
+  },
+  {
+    "module": "identity.py",
+    "original": "rescore_equivalent_species.py",
+    "source_sha256": "19cf57a822e611cef74696111d350de6fa733399012fb2272f4ef20c53808318"
+  },
+  {
+    "module": "reward_state.py",
+    "original": "cot120_fourrole_core.py",
+    "source_sha256": "1e2c9e6a95c0788d72869ce5c749812f2afdbba4f0484fc8f728e76dbbe905db"
+  },
+  {
+    "module": "rewards.py",
+    "original": "cot240_staticbag_core.py",
+    "source_sha256": "e54f2121d6aeba56f4e605de28cb9f6085e37cb3f3ea6c50629ded2342179f40"
+  },
+  {
+    "module": "context_mask.py",
+    "original": "cot_context_bpl_core.py",
+    "source_sha256": "d461c8ec7e6c041fc6fbe094b759b872c7bf9e5c45329c17444aa0977ea74aae"
+  },
+  {
+    "module": "context_fork.py",
+    "original": "bpl_context_bidirectional_core.py",
+    "source_sha256": "9c713a3bb2f4b8daa197ed2fb483c4ee64184c0ada007cb50030467e2d57ade6"
+  },
+  {
+    "module": "auxiliary.py",
+    "original": "bpl_context_bidirectional_engine.py",
+    "source_sha256": "87d6ae5b7729667a7d5d3c0f631f73790568321e439a00b4e692820c7db30237"
+  },
+  {
+    "module": "sampling.py",
+    "original": "cot_context_bpl_sampling_fast.py",
+    "source_sha256": "a5220eec7561bd8124127d840bb7d034f4c4ca1d614ea6fa5f9d40e40096ed0d"
+  },
+  {
+    "module": "reward_guard.py",
+    "original": "cot_context_bpl_reward_guard.py",
+    "source_sha256": "fc2e73fe8802d261bbfe3de8899f419e889d373546f5fcceadfcb82f7551f806"
+  },
+  {
+    "module": "policy.py",
+    "original": "bpl_name_repair_core.py",
+    "functions": [
+      "policy_reference_terms",
+      "capture_gradients"
+    ],
+    "source_sha256": "3ea2a9fc5efd5181eba567f4ad984498a09d634f0e860bddb1f90a101a52f361"
+  },
+  {
+    "module": "policy.py",
+    "original": "train_cot240_staticbag_rl.py",
+    "functions": [
+      "fork_triplets"
+    ],
+    "source_sha256": "b46f14ff4f7a034f68cf7bac08e8eb0165d8ddbd123f6397ece16d424574f89a"
+  }
+]

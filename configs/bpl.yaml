@@ -1,0 +1,22 @@
+model_path: models/Qwen2.5-VL-3B-Instruct
+parent_adapter: outputs/sft/final_adapter
+data_root: data/CUB_200_2011
+assets_dir: assets
+output_dir: outputs/bpl
+seed: 42
+device: cuda:0
+dtype: bfloat16
+min_pixels: 50176
+max_pixels: 262144
+bpl:
+  max_updates: 240
+  learning_rate: 0.000005
+  beta: 0.02
+  lambda_fork: 0.1
+  lambda_path: 0.1
+  margin: 0.2
+  max_new_tokens: 4096
+  temperature: 0.8
+  max_grad_norm: 1.0
+  fixed_actor_normalizer: 8192
+  checkpoint_interval: 1

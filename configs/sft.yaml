@@ -1,0 +1,21 @@
+model_path: models/Qwen2.5-VL-3B-Instruct
+data_root: data/CUB_200_2011
+assets_dir: assets
+output_dir: outputs/sft
+seed: 42
+device: cuda:0
+dtype: bfloat16
+min_pixels: 50176
+max_pixels: 262144
+sft:
+  epochs: 10
+  learning_rate: 0.0001
+  batch_size: 8
+  microbatch_size: 2
+  lora_rank: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  warmup_ratio: 0.03
+  max_grad_norm: 1.0
+  context_limit: 4096
+  checkpoint_every: 20

@@ -1,0 +1,5 @@
+Identify the organism in this image at the requested ranks: kingdom, phylum, class, order, family, genus, species.
+Reason briefly from visible evidence and relevant taxonomic knowledge; revise hypotheses when needed.
+Before the final answer, verify the proposed species against the image and check its ancestor chain; retain supported decisions and revise only conflicts.
+Return <think>...</think> followed by exactly one <answer> JSON with the requested rank keys. Use scientific names and a full binomial for species where supported.
+Use null for an uncertain value.

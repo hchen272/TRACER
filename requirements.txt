@@ -1,0 +1,14 @@
+# Install torch/torchvision with the matching CUDA wheel index first (README).
+torch==2.8.0
+torchvision==0.23.0
+transformers==4.57.6
+peft==0.17.1
+accelerate==1.10.1
+huggingface-hub==0.36.0
+tokenizers==0.22.2
+safetensors==0.6.2
+numpy==1.26.4
+Pillow==11.3.0
+PyYAML==6.0.2
+sentencepiece==0.2.1
+protobuf==6.32.0

@@ -1,0 +1,305 @@
+{
+  "annotation_scope": "Only original TRAIN480 images used by this RL run. Original benchmark/EVAL files are unchanged.",
+  "annotations": [
+    {
+      "image_id": 125,
+      "class_id": 3,
+      "image_sha256": "5c9f15308d71fcf820e62e207823a26b06cc21f6815b6ec4388d5d5e3625f6d9",
+      "scope": "this_RL_TRAIN_image_only_not_EVAL_not_global",
+      "human_verified": false,
+      "scientific_name": "Phoebetria palpebrata",
+      "aliases": [
+        "Light-mantled Albatross"
+      ],
+      "rank_overrides": {
+        "species": "Phoebetria palpebrata"
+      },
+      "known_rank_mask": {
+        "kingdom": true,
+        "phylum": true,
+        "class": true,
+        "order": true,
+        "family": true,
+        "genus": true,
+        "species": true
+      },
+      "leaf_type": "species",
+      "status": "AI_reviewed_image_scoped_scientific_annotation",
+      "visual_evidence": "The handled bird has a clearly pale gray body/mantle and neck contrasting with the dark head, a dark bill and a pale eye crescent. No location or measurement is inferred.",
+      "uncertainty": "Image-supported scientific inference, not a new original CUB label or genetic verification."
+    },
+    {
+      "image_id": 158,
+      "class_id": 3,
+      "image_sha256": "c500ecc0614887a2422abf2f0bead6f4d4e6b0d181ae1c337aebbf78e1f3d1ba",
+      "scope": "this_RL_TRAIN_image_only_not_EVAL_not_global",
+      "human_verified": false,
+      "scientific_name": "Phoebetria palpebrata",
+      "aliases": [
+        "Light-mantled Albatross"
+      ],
+      "rank_overrides": {
+        "species": "Phoebetria palpebrata"
+      },
+      "known_rank_mask": {
+        "kingdom": true,
+        "phylum": true,
+        "class": true,
+        "order": true,
+        "family": true,
+        "genus": true,
+        "species": true
+      },
+      "leaf_type": "species",
+      "status": "AI_reviewed_image_scoped_scientific_annotation",
+      "visual_evidence": "Despite the blue color cast, the flying bird has a pale gray body/mantle contrasting with dark head and darker wings, a pale eye crescent and a dark bill. The photographer signature is not species evidence.",
+      "uncertainty": "Image-supported scientific inference, not a new original CUB label or genetic verification."
+    },
+    {
+      "image_id": 168,
+      "class_id": 3,
+      "image_sha256": "7d794591ba62a6082720bb9bb5ceb46fe751dd140618d0e981ed18c9789cae83",
+      "scope": "this_RL_TRAIN_image_only_not_EVAL_not_global",
+      "human_verified": false,
+      "scientific_name": "Phoebetria palpebrata",
+      "aliases": [
+        "Light-mantled Albatross"
+      ],
+      "rank_overrides": {
+        "species": "Phoebetria palpebrata"
+      },
+      "known_rank_mask": {
+        "kingdom": true,
+        "phylum": true,
+        "class": true,
+        "order": true,
+        "family": true,
+        "genus": true,
+        "species": true
+      },
+      "leaf_type": "species",
+      "status": "AI_reviewed_image_scoped_scientific_annotation",
+      "visual_evidence": "The flying bird has a pale gray mantle and neck contrasting with the dark head and darker wings, a pale eye crescent and a dark bill. This repeats the prior authorized image-specific inference.",
+      "uncertainty": "Image-supported scientific inference, not a new original CUB label or genetic verification."
+    },
+    {
+      "image_id": 174,
+      "class_id": 3,
+      "image_sha256": "d6dad08b622368dbd8381e6d47e173214920df5f6a8cffa44df0f567788abc3c",
+      "scope": "this_RL_TRAIN_image_only_not_EVAL_not_global",
+      "human_verified": false,
+      "scientific_name": "Phoebetria palpebrata",
+      "aliases": [
+        "Light-mantled Albatross"
+      ],
+      "rank_overrides": {
+        "species": "Phoebetria palpebrata"
+      },
+      "known_rank_mask": {
+        "kingdom": true,
+        "phylum": true,
+        "class": true,
+        "order": true,
+        "family": true,
+        "genus": true,
+        "species": true
+      },
+      "leaf_type": "species",
+      "status": "AI_reviewed_image_scoped_scientific_annotation",
+      "visual_evidence": "The cliff-perched bird has a pale gray neck/body/mantle contrasting with a dark head and folded wings, plus a dark bill and pale eye crescent. Fine bill-line color is not reliably resolved.",
+      "uncertainty": "Image-supported scientific inference, not a new original CUB label or genetic verification."
+    },
+    {
+      "image_id": 5280,
+      "class_id": 91,
+      "image_sha256": "08ca36f8de75520238f52b1466faff0701f823a5a42e2e1e8f2de3957c662cf7",
+      "scope": "this_RL_TRAIN_image_only_not_EVAL_not_global",
+      "human_verified": false,
+      "scientific_name": "Mimus polyglottos",
+      "aliases": [
+        "Northern Mockingbird",
+        "Mockingbird"
+      ],
+      "rank_overrides": {
+        "species": "Mimus polyglottos"
+      },
+      "known_rank_mask": {
+        "kingdom": true,
+        "phylum": true,
+        "class": true,
+        "order": true,
+        "family": true,
+        "genus": false,
+        "species": true
+      },
+      "leaf_type": "species",
+      "status": "published_research_convention_with_explicit_ambiguity"
+    },
+    {
+      "image_id": 5297,
+      "class_id": 91,
+      "image_sha256": "9a2f1a8d51f358afab75f4861e918e2f002563c28c8a629bba48292b40b21579",
+      "scope": "this_RL_TRAIN_image_only_not_EVAL_not_global",
+      "human_verified": false,
+      "scientific_name": "Mimus polyglottos",
+      "aliases": [
+        "Northern Mockingbird",
+        "Mockingbird"
+      ],
+      "rank_overrides": {
+        "species": "Mimus polyglottos"
+      },
+      "known_rank_mask": {
+        "kingdom": true,
+        "phylum": true,
+        "class": true,
+        "order": true,
+        "family": true,
+        "genus": false,
+        "species": true
+      },
+      "leaf_type": "species",
+      "status": "published_research_convention_with_explicit_ambiguity"
+    },
+    {
+      "image_id": 5303,
+      "class_id": 91,
+      "image_sha256": "30f236b4a706c3b8effd92f69939b07c498a6cef1786511cb36af08590988d60",
+      "scope": "this_RL_TRAIN_image_only_not_EVAL_not_global",
+      "human_verified": false,
+      "scientific_name": "Mimus polyglottos",
+      "aliases": [
+        "Northern Mockingbird",
+        "Mockingbird"
+      ],
+      "rank_overrides": {
+        "species": "Mimus polyglottos"
+      },
+      "known_rank_mask": {
+        "kingdom": true,
+        "phylum": true,
+        "class": true,
+        "order": true,
+        "family": true,
+        "genus": false,
+        "species": true
+      },
+      "leaf_type": "species",
+      "status": "published_research_convention_with_explicit_ambiguity"
+    },
+    {
+      "image_id": 5308,
+      "class_id": 91,
+      "image_sha256": "0571be0f4ff50a380c2fd55abffdac0efd36544d01895157e1c95f631bad3e03",
+      "scope": "this_RL_TRAIN_image_only_not_EVAL_not_global",
+      "human_verified": false,
+      "scientific_name": "Mimus polyglottos",
+      "aliases": [
+        "Northern Mockingbird",
+        "Mockingbird"
+      ],
+      "rank_overrides": {
+        "species": "Mimus polyglottos"
+      },
+      "known_rank_mask": {
+        "kingdom": true,
+        "phylum": true,
+        "class": true,
+        "order": true,
+        "family": true,
+        "genus": false,
+        "species": true
+      },
+      "leaf_type": "species",
+      "status": "published_research_convention_with_explicit_ambiguity"
+    },
+    {
+      "image_id": 10013,
+      "class_id": 171,
+      "image_sha256": "3576a7eba04baa853bd0b47cd6871ce3f38ff8b3c50f8e5532b00af6c793847c",
+      "scope": "this_RL_TRAIN_image_only_not_EVAL_not_global",
+      "human_verified": false,
+      "scientific_name": null,
+      "rank_overrides": {
+        "species": "Myrtle Warbler"
+      },
+      "known_rank_mask": {
+        "kingdom": true,
+        "phylum": true,
+        "class": true,
+        "order": true,
+        "family": true,
+        "genus": true,
+        "species": true
+      },
+      "leaf_type": "subspecies_group",
+      "status": "benchmark_subspecies_group_not_image_verified_trinomial"
+    },
+    {
+      "image_id": 10018,
+      "class_id": 171,
+      "image_sha256": "efc2cafccc887d94998924a84edc0de19f56f69a6073b52cc655b9bfe7d94e5a",
+      "scope": "this_RL_TRAIN_image_only_not_EVAL_not_global",
+      "human_verified": false,
+      "scientific_name": null,
+      "rank_overrides": {
+        "species": "Myrtle Warbler"
+      },
+      "known_rank_mask": {
+        "kingdom": true,
+        "phylum": true,
+        "class": true,
+        "order": true,
+        "family": true,
+        "genus": true,
+        "species": true
+      },
+      "leaf_type": "subspecies_group",
+      "status": "benchmark_subspecies_group_not_image_verified_trinomial"
+    },
+    {
+      "image_id": 10046,
+      "class_id": 171,
+      "image_sha256": "7348e87b8dabf83fd7e26bf8906561a90927a1769a250cd1c441726ee9e443d6",
+      "scope": "this_RL_TRAIN_image_only_not_EVAL_not_global",
+      "human_verified": false,
+      "scientific_name": null,
+      "rank_overrides": {
+        "species": "Myrtle Warbler"
+      },
+      "known_rank_mask": {
+        "kingdom": true,
+        "phylum": true,
+        "class": true,
+        "order": true,
+        "family": true,
+        "genus": true,
+        "species": true
+      },
+      "leaf_type": "subspecies_group",
+      "status": "benchmark_subspecies_group_not_image_verified_trinomial"
+    },
+    {
+      "image_id": 10049,
+      "class_id": 171,
+      "image_sha256": "5d0f2c0e20ed07edcd615822c23fa94768f13162e5c70677e0ca31b65eba1c09",
+      "scope": "this_RL_TRAIN_image_only_not_EVAL_not_global",
+      "human_verified": false,
+      "scientific_name": null,
+      "rank_overrides": {
+        "species": "Myrtle Warbler"
+      },
+      "known_rank_mask": {
+        "kingdom": true,
+        "phylum": true,
+        "class": true,
+        "order": true,
+        "family": true,
+        "genus": true,
+        "species": true
+      },
+      "leaf_type": "subspecies_group",
+      "status": "benchmark_subspecies_group_not_image_verified_trinomial"
+    }
+  ]
+}

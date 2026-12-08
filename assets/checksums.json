@@ -1,0 +1,13 @@
+{
+  "aliases.json": "eda75ba448e2b2ea814366afb0d51df2eb07163ea1b2cc4e87f17b2b0fa2d211",
+  "bags240.json": "d51956edb9cc92102235cc65b05f0e2cdaceb92a86156174b3309a50b73bc767",
+  "class_split.json": "bbd2cc2f7e1e60e33b166d1f4b6ae17c16d4aa47a5350aeb5c9bef39004c5ecb",
+  "core_provenance.json": "1ec1c85eb83505d2e5c0f278163df8b1c90e18927023b6bacab6f4ca0b410533",
+  "evaluation5794.jsonl": "f64f6968cf2ec37aad5fb590671d454ff40f8e7c9f7be7697c3bab19fcd8f380",
+  "provenance.json": "f72f1b57203d66724d132c3cd46e94ceed3bcbbed70b5a851c294ff6aeaacf8a",
+  "student_prompt.txt": "023ca7cd351f17f857ade85654a699fed52be85278243e4d49e1a39e8f7c6da0",
+  "support480.json": "f5bc0515179250a43cb4fa39e9f2814fd8a2080ae4a91f67cf2b9ae7a3e20f78",
+  "taxonomy.json": "be1390ff5c00e931a4cd94a928e25d24796ac57c8f22f3bf91b1f3416db40d1b",
+  "teacher240.jsonl": "cc14bddf64cfbd23078a2e143cf6c247758712a716dc8e1f05e9a5d4045cc896",
+  "train_annotations.json": "a9d69f2888aa6b38089804f04fd65a95e6f41b949586c1d482ad149198f9b21c"
+}

@@ -1,0 +1,321 @@
+{
+  "schema_version": 2,
+  "policy": "Globally map only exact authority-verified same-species synonyms; do not merge broad/narrow taxa or rewrite emitted ancestors.",
+  "aliases": [
+    {
+      "alias": "Carduelis tristis",
+      "canonical_scientific_name": "Spinus tristis",
+      "class_ids": [
+        47
+      ],
+      "status": "verified",
+      "same_species_verified": true,
+      "scope": "species_leaf_only",
+      "source_urls": [
+        "https://api.gbif.org/v1/species/match?name=Carduelis+tristis&strict=true",
+        "https://api.gbif.org/v1/species/match?name=Spinus+tristis&strict=true",
+        "https://www.gbif.org/species/5231640"
+      ]
+    },
+    {
+      "alias": "Carpodacus purpureus",
+      "canonical_scientific_name": "Haemorhous purpureus",
+      "class_ids": [
+        35
+      ],
+      "status": "verified",
+      "same_species_verified": true,
+      "scope": "species_leaf_only",
+      "source_urls": [
+        "https://api.gbif.org/v1/species/match?name=Carpodacus+purpureus&strict=true",
+        "https://api.gbif.org/v1/species/match?name=Haemorhous+purpureus&strict=true",
+        "https://www.gbif.org/species/7804446"
+      ]
+    },
+    {
+      "alias": "Phalacrocorax urile",
+      "canonical_scientific_name": "Urile urile",
+      "class_ids": [
+        24
+      ],
+      "status": "verified",
+      "same_species_verified": true,
+      "scope": "species_leaf_only",
+      "source_urls": [
+        "https://api.gbif.org/v1/species/match?name=Phalacrocorax+urile&strict=true",
+        "https://api.gbif.org/v1/species/match?name=Urile+urile&strict=true",
+        "https://www.gbif.org/species/2481874"
+      ]
+    },
+    {
+      "alias": "Ammodramus bairdii",
+      "canonical_scientific_name": "Centronyx bairdii",
+      "class_ids": [
+        113
+      ],
+      "status": "verified",
+      "same_species_verified": true,
+      "scope": "species_leaf_only",
+      "source_urls": [
+        "https://api.gbif.org/v1/species/match?name=Ammodramus+bairdii&strict=true",
+        "https://api.gbif.org/v1/species/match?name=Centronyx+bairdii&strict=true",
+        "https://www.gbif.org/species/10783710"
+      ]
+    },
+    {
+      "alias": "Sterna antillarum",
+      "canonical_scientific_name": "Sternula antillarum",
+      "class_ids": [
+        147
+      ],
+      "status": "verified",
+      "same_species_verified": true,
+      "scope": "species_leaf_only",
+      "source_urls": [
+        "https://api.gbif.org/v1/species/match?name=Sterna+antillarum&strict=true",
+        "https://api.gbif.org/v1/species/match?name=Sternula+antillarum&strict=true",
+        "https://www.gbif.org/species/5789285"
+      ]
+    },
+    {
+      "alias": "Dendroica caerulescens",
+      "canonical_scientific_name": "Setophaga caerulescens",
+      "class_ids": [
+        160
+      ],
+      "status": "verified",
+      "same_species_verified": true,
+      "scope": "species_leaf_only",
+      "source_urls": [
+        "https://api.gbif.org/v1/species/match?name=Dendroica+caerulescens&strict=true",
+        "https://api.gbif.org/v1/species/match?name=Setophaga+caerulescens&strict=true",
+        "https://www.gbif.org/species/7341828"
+      ]
+    },
+    {
+      "alias": "Picoides pubescens",
+      "canonical_scientific_name": "Dryobates pubescens",
+      "class_ids": [
+        192
+      ],
+      "status": "verified",
+      "same_species_verified": true,
+      "scope": "species_leaf_only",
+      "source_urls": [
+        "https://api.gbif.org/v1/species/match?name=Picoides+pubescens&strict=true",
+        "https://api.gbif.org/v1/species/match?name=Dryobates+pubescens&strict=true",
+        "https://www.gbif.org/species/9149595"
+      ]
+    },
+    {
+      "alias": "Diomedea immutabilis",
+      "canonical_scientific_name": "Phoebastria immutabilis",
+      "class_ids": [
+        2
+      ],
+      "status": "verified",
+      "same_species_verified": true,
+      "scope": "species_leaf_only",
+      "source_urls": [
+        "https://api.gbif.org/v1/species/match?name=Diomedea+immutabilis&strict=true",
+        "https://api.gbif.org/v1/species/match?name=Phoebastria+immutabilis&strict=true",
+        "https://www.gbif.org/species/2481381"
+      ]
+    },
+    {
+      "alias": "Ammodramus henslowii",
+      "canonical_scientific_name": "Centronyx henslowii",
+      "class_ids": [
+        123
+      ],
+      "status": "verified",
+      "same_species_verified": true,
+      "scope": "species_leaf_only",
+      "source_urls": [
+        "https://api.gbif.org/v1/species/match?name=Ammodramus+henslowii&strict=true",
+        "https://api.gbif.org/v1/species/match?name=Centronyx+henslowii&strict=true",
+        "https://www.gbif.org/species/10850807"
+      ]
+    },
+    {
+      "alias": "Ammodramus maritimus",
+      "canonical_scientific_name": "Ammospiza maritima",
+      "class_ids": [
+        128
+      ],
+      "status": "verified",
+      "same_species_verified": true,
+      "scope": "species_leaf_only",
+      "source_urls": [
+        "https://api.gbif.org/v1/species/match?name=Ammodramus+maritimus&strict=true",
+        "https://api.gbif.org/v1/species/match?name=Ammospiza+maritima&strict=true",
+        "https://www.gbif.org/species/2491116"
+      ]
+    },
+    {
+      "alias": "Ceryle alcyon",
+      "canonical_scientific_name": "Megaceryle alcyon",
+      "class_ids": [
+        79
+      ],
+      "status": "verified",
+      "same_species_verified": true,
+      "scope": "species_leaf_only",
+      "source_urls": [
+        "https://api.gbif.org/v1/species/match?name=Ceryle+alcyon&strict=true",
+        "https://api.gbif.org/v1/species/match?name=Megaceryle+alcyon&strict=true",
+        "https://www.gbif.org/species/2475472"
+      ]
+    },
+    {
+      "alias": "Coccothraustes vespertinus",
+      "canonical_scientific_name": "Hesperiphona vespertina",
+      "class_ids": [
+        55
+      ],
+      "status": "verified",
+      "same_species_verified": true,
+      "scope": "species_leaf_only",
+      "source_urls": [
+        "https://api.gbif.org/v1/species/match?name=Coccothraustes+vespertinus&strict=true",
+        "https://api.gbif.org/v1/species/match?name=Hesperiphona+vespertina&strict=true",
+        "https://www.gbif.org/species/2494324"
+      ]
+    },
+    {
+      "alias": "Dendroica castanea",
+      "canonical_scientific_name": "Setophaga castanea",
+      "class_ids": [
+        158
+      ],
+      "status": "verified",
+      "same_species_verified": true,
+      "scope": "species_leaf_only",
+      "source_urls": [
+        "https://api.gbif.org/v1/species/match?name=Dendroica+castanea&strict=true",
+        "https://api.gbif.org/v1/species/match?name=Setophaga+castanea&strict=true",
+        "https://www.gbif.org/species/6093202"
+      ]
+    },
+    {
+      "alias": "Dendroica discolor",
+      "canonical_scientific_name": "Setophaga discolor",
+      "class_ids": [
+        176
+      ],
+      "status": "verified",
+      "same_species_verified": true,
+      "scope": "species_leaf_only",
+      "source_urls": [
+        "https://api.gbif.org/v1/species/match?name=Dendroica+discolor&strict=true",
+        "https://api.gbif.org/v1/species/match?name=Setophaga+discolor&strict=true",
+        "https://www.gbif.org/species/7341789"
+      ]
+    },
+    {
+      "alias": "Dendroica pensylvanica",
+      "canonical_scientific_name": "Setophaga pensylvanica",
+      "class_ids": [
+        165
+      ],
+      "status": "verified",
+      "same_species_verified": true,
+      "scope": "species_leaf_only",
+      "source_urls": [
+        "https://api.gbif.org/v1/species/match?name=Dendroica+pensylvanica&strict=true",
+        "https://api.gbif.org/v1/species/match?name=Setophaga+pensylvanica&strict=true",
+        "https://www.gbif.org/species/6092942"
+      ]
+    },
+    {
+      "alias": "Dendroica tigrina",
+      "canonical_scientific_name": "Setophaga tigrina",
+      "class_ids": [
+        163
+      ],
+      "status": "verified",
+      "same_species_verified": true,
+      "scope": "species_leaf_only",
+      "source_urls": [
+        "https://api.gbif.org/v1/species/match?name=Dendroica+tigrina&strict=true",
+        "https://api.gbif.org/v1/species/match?name=Setophaga+tigrina&strict=true",
+        "https://www.gbif.org/species/6093357"
+      ]
+    },
+    {
+      "alias": "Oporornis formosus",
+      "canonical_scientific_name": "Geothlypis formosa",
+      "class_ids": [
+        168
+      ],
+      "status": "verified",
+      "same_species_verified": true,
+      "scope": "species_leaf_only",
+      "source_urls": [
+        "https://api.gbif.org/v1/species/match?name=Oporornis+formosus&strict=true",
+        "https://api.gbif.org/v1/species/match?name=Geothlypis+formosa&strict=true",
+        "https://www.gbif.org/species/6093586"
+      ]
+    },
+    {
+      "alias": "Picoides borealis",
+      "canonical_scientific_name": "Leuconotopicus borealis",
+      "class_ids": [
+        190
+      ],
+      "status": "verified",
+      "same_species_verified": true,
+      "scope": "species_leaf_only",
+      "source_urls": [
+        "https://api.gbif.org/v1/species/match?name=Picoides+borealis&strict=true",
+        "https://api.gbif.org/v1/species/match?name=Leuconotopicus+borealis&strict=true",
+        "https://www.gbif.org/species/9046711"
+      ]
+    },
+    {
+      "alias": "Seiurus noveboracensis",
+      "canonical_scientific_name": "Parkesia noveboracensis",
+      "class_ids": [
+        183
+      ],
+      "status": "verified",
+      "same_species_verified": true,
+      "scope": "species_leaf_only",
+      "source_urls": [
+        "https://api.gbif.org/v1/species/match?name=Seiurus+noveboracensis&strict=true",
+        "https://api.gbif.org/v1/species/match?name=Parkesia+noveboracensis&strict=true",
+        "https://www.gbif.org/species/6093856"
+      ]
+    },
+    {
+      "alias": "Vermivora peregrina",
+      "canonical_scientific_name": "Leiothlypis peregrina",
+      "class_ids": [
+        179
+      ],
+      "status": "verified",
+      "same_species_verified": true,
+      "scope": "species_leaf_only",
+      "source_urls": [
+        "https://api.gbif.org/v1/species/match?name=Vermivora+peregrina&strict=true",
+        "https://api.gbif.org/v1/species/match?name=Leiothlypis+peregrina&strict=true",
+        "https://www.gbif.org/species/7415507"
+      ]
+    },
+    {
+      "alias": "Vermivora ruficapilla",
+      "canonical_scientific_name": "Leiothlypis ruficapilla",
+      "class_ids": [
+        172
+      ],
+      "status": "verified",
+      "same_species_verified": true,
+      "scope": "species_leaf_only",
+      "source_urls": [
+        "https://api.gbif.org/v1/species/match?name=Vermivora+ruficapilla&strict=true",
+        "https://api.gbif.org/v1/species/match?name=Leiothlypis+ruficapilla&strict=true",
+        "https://www.gbif.org/species/7531611"
+      ]
+    }
+  ]
+}
